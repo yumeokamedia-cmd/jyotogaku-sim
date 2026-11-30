@@ -38,7 +38,7 @@ npm create cloudflare@latest -- --template=cloudflare/templates/vite-react-templ
 ```
 
 A live deployment of this template is available at:
-[https://react-vite-template.templates.workers.dev](https://react-vite-template.templates.workers.dev)
+[https://jyotogaku-sim.templates.workers.dev](https://jyotogaku-sim.templates.workers.dev)
 
 ## Development
 
